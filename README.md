@@ -24,10 +24,10 @@ This project provides a custom Java implementation from scratch of a Binary Sear
 `inOrderSuc(Node node)`: Finds the in-order successor of a given node (used specifically during the deletion of nodes with two children).
 
 ## Edge Cases Handled
-**Duplicate Keys**: The insert method enforces unique keys. If a user attempts to insert a duplicate value (e.g., inserting 4 twice), the console prints an error message, and the insertion is skipped.
+**Duplicate Keys**: The `insert` method enforces unique keys. If a user attempts to insert a duplicate value (e.g., inserting `4` twice), the console prints an error message, and the insertion is skipped.
 
-**Non-Existent Keys**: If deleteKey is called for a value that does not exist in the tree, it prints a notification ("Key is not in the tree") rather than crashing.
+**Non-Existent Keys**: If `deleteKey` is called for a value that does not exist in the tree, it prints a notification ("Key is not in the tree") rather than crashing.
 
-**Root Deletion**: The code specifically checks if (current == root) to ensure the root pointer is updated correctly if the root node is deleted.
+**Root Deletion**: The code specifically checks `if (current == root)` to ensure the root pointer is updated correctly if the root node is deleted.
 
-**Empty Tree**: The insert method correctly handles initializing the root if the tree is currently empty.
+**Empty Tree**: The `insert` method correctly handles initializing the `root` if the tree is currently empty.
